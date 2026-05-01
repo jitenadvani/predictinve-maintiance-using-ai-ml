@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+test.ipynb
+
+# Local app state (must stay on each user's device)
+data/
+artifacts/
+model_exports/
+catboost_info/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Logs and local temp files
+*.log
+*.tmp
+*.bak
+training_report_*.csv
+training_report_*.json
+predictions_with_flags*.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
